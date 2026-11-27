@@ -4,7 +4,7 @@
 ## Goal
 Build a **reproducible** ML pipeline to classify **benign vs malignant** tumours, with honest evaluation (patient-level splits where applicable).
 
-### Poster
+## Poster
 Awarded 'Best [Poster](IRC_project_poster_group6.pdf)' among our 'Interdisciplinary Research Computing' module cohort (Imperial College London).
 
 ## Introduction
